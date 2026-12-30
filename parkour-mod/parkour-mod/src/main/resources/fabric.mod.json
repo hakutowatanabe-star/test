@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "parkour",
+	"version": "${version}",
+	"name": "Parkour",
+	"description": "壁キック・壁登り・崖登り・スライディング・壁走り",
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.example.parkour.ParkourMod"],
+		"client": ["com.example.parkour.client.ParkourClient"]
+	},
+	"mixins": ["parkour.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*",
+		"gravity_changer": "*"
+	}
+}
